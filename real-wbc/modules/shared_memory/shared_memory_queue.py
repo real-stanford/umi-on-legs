@@ -5,12 +5,12 @@ from typing import Dict, List, Union
 
 import numpy as np
 
-from api.shared_memory.shared_memory_util import (
+from modules.shared_memory.shared_memory_util import (
     ArraySpec,
     SharedAtomicCounter,
     SharedCounter,
 )
-from api.shared_memory.shared_ndarray import SharedNDArray
+from modules.shared_memory.shared_ndarray import SharedNDArray
 
 
 class SharedMemoryQueue:
